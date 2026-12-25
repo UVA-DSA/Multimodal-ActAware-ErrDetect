@@ -327,14 +327,10 @@ Appendix B is the authoritative reference for the prompt sets implemented in
 `jigsaws/textprompts.py` and `SAR_RARP/textprompt.py`; Appendix A documents the
 context-state to triplet mapping those interaction prompts are built from.
 
-## Repository information and contacts
+## Project contacts
 
-The [JIGSAWS](jigsaws/) and [SAR-RARP50](SAR_RARP/) pipelines train and evaluate the real-time surgical error detectors described in our [IEEE Robotics and Automation Letters paper](https://doi.org/10.1109/LRA.2026.3726373).
-
-The co-first authors maintain this repository.
-
-- **Seyed Hamid Reza Roodabeh** — [ydq9ag@virginia.edu](mailto:ydq9ag@virginia.edu)
-- **Zongyu Li** — [zl7qw@virginia.edu](mailto:zl7qw@virginia.edu)
+- **Seyed Hamid Reza Roodabeh** · [ydq9ag@virginia.edu](mailto:ydq9ag@virginia.edu)
+- **Zongyu Li** · [zl7qw@virginia.edu](mailto:zl7qw@virginia.edu)
 
 ## Citation
 
