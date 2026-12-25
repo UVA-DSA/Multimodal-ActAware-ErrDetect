@@ -330,7 +330,6 @@ context-state to triplet mapping those interaction prompts are built from.
 ## Project contacts
 
 - **Seyed Hamid Reza Roodabeh** · [ydq9ag@virginia.edu](mailto:ydq9ag@virginia.edu)
-- **Zongyu Li** · [zl7qw@virginia.edu](mailto:zl7qw@virginia.edu)
 
 ## Citation
 
